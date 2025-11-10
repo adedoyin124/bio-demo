@@ -1,0 +1,72 @@
+body{
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-size: 20px;
+
+}
+
+header{
+    font-style: normal;
+  font-size: 40px;
+  color:burlywood;
+}
+
+nav{
+    font-size: 25px;
+}
+
+a {
+    color: black;
+}
+
+ul >li{
+    color: gray;
+}
+
+h3{
+    font-size: 40px;
+}
+
+h4{
+    font-size: 30px;
+}
+img{
+    background-color: gray;
+    border-radius: 20px;
+}
+
+article > h2{
+    color: bisque;
+}
+
+article > p{
+    color: violet;
+}
+
+table{
+    font-size: 15px;
+    tr{
+        color: white;
+        background-color: black;
+    }
+}
+
+form{
+    font-size: 16px;
+}
+textarea{
+    height: 30%;
+    width: 30%;
+}
+
+button{
+    background-color: black;
+    color: blanchedalmond;
+}
+
+footer{
+    background-color: black;
+    height: 100px;
+    color: aliceblue;
+}
